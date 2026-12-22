@@ -9,7 +9,7 @@ on:
           uses: actions/checkout@v2
 
         - name: Validate html file
-          run: test -f index.html || echo "index.html file is missing"
+          run: test -f index.html
 
         - name: Validate js file
-          run: test -f script.js || echo "script.js file is missing"
+          run: test -f script.js
