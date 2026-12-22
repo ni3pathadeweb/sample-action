@@ -1,9 +1,9 @@
 name: Validate Files
-on:
-  push:
-    jobs:
-    validate-files:
+on: push
+jobs:
+    validate-file:
       runs-on: ubuntu-latest
+      
       steps:
         - name: Checkout code
           uses: actions/checkout@v2
