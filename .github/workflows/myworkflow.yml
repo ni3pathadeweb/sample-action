@@ -1,12 +1,16 @@
-# This is a basic workflow to help you get started with Actions
 
 name: First Workflow
-on: workflow_dispatch
+
+on:
+  workflow_dispatch:
+
 jobs:
   first-job:
-   runs-on: ubuntu-latest
-   steps:
-     - name: github action
-       run: echo "This is first workflow in github action"
-     - name: Bye github action
-       run: echo "Bye github action"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Github Action
+        run: echo "This is first workflow in GitHub Actions"
+
+      - name: Bye Github Action
+        run: echo "Bye GitHub Actions"
